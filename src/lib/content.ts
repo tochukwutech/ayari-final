@@ -157,9 +157,8 @@ export const workGalleries: Record<string, GalleryPhoto[]> = {
 export const contactDetails = {
   inquiriesEmail: "ayaricollective@gmail.com",
   socials: [
-    { label: "Instagram", href: "https://instagram.com/ayari" },
-    { label: "TikTok", href: "https://tiktok.com/@ayari" },
-    { label: "X", href: "https://x.com/ayari" },
+    { label: "Instagram", href: "https://instagram.com/ayaricollective.ng" },
+    { label: "TikTok", href: "https://tiktok.com/@ayari_collective" },
   ],
 };
 
