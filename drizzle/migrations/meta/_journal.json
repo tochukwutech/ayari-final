@@ -1,0 +1,34 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1794909446283,
+      "tag": "0000_work_galleries",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1794909600399,
+      "tag": "0001_restrict_gallery_role_check",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1794911923227,
+      "tag": "0002_member_profiles_vendor_applications",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1795922829746,
+      "tag": "0003_restrict_unused_gallery_reads",
+      "breakpoints": true
+    }
+  ]
+}
